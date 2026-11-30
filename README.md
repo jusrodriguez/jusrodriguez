@@ -7,7 +7,7 @@ Estudiante de **Ingeniería de Sistemas** y **Psicología** en la Universidad Na
 Front-End · Microservicios · IA aplicada · Bogotá, Colombia
  
 </div>
----
+
  
 ### Actualmente
  
