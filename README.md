@@ -4,7 +4,7 @@
 
 ### Front-End Developer con enfoque en producto y uso riguroso de IA
 
-Estudiante de **Ingeniería de Sistemas** · Universidad Nacional de Colombia
+Estudiante de décimo semestre en  **Ingeniería de Sistemas** · Universidad Nacional de Colombia
 React · Astro · TypeScript · Microservicios · Bogotá, Colombia
 
 </div>
