@@ -78,12 +78,13 @@ Notebooks y experimentos del curso de Computación Visual: procesamiento de imá
 - **Stack:** Python, Jupyter, NumPy.
 - **Aprendizaje clave:** fundamentos matemáticos detrás de las interfaces visuales modernas.
 
-### [HeartSoundApp](https://github.com/jusrodriguez/HeartSoundApp) — Análisis de sonidos cardíacos
+### [HeartSoundApp](https://github.com/jusrodriguez/HeartSoundApp) — Clasificación de sonidos cardíacos con deep learning
 
-Aplicación para capturar y analizar grabaciones de sonidos cardíacos.
+Aplicación web para capturar sonidos cardíacos y clasificarlos en tiempo real con un modelo de redes neuronales. Backend en FastAPI que procesa la señal con `librosa` y consume un modelo entrenado en TensorFlow; frontend en React con monitor cardíaco en vivo.
 
-- **Stack:** JavaScript, procesamiento de audio.
-- **Aprendizaje clave:** manejo de datos de audio en el navegador y visualización en tiempo real.
+- **Mi rol:** desarrollo full-stack en equipo de dos (con [@AnaGonzalezz](https://github.com/AnaGonzalezz)).
+- **Stack:** React, FastAPI, TensorFlow, TensorFlow Hub, librosa, Python.
+- **Aprendizaje clave:** integrar un modelo de ML como servicio consumible desde el navegador, con captura y streaming de audio en tiempo real.
 
 ---
 
